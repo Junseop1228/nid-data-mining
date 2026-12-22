@@ -1,3 +1,21 @@
+> [!NOTE]
+> **About this fork — Junseop Kim's contribution**
+>
+> **Data Mining course project, SeoulTech, 2026** · Team of 3 · **Role: Team lead**
+>
+> | | |
+> |---|---|
+> | Data | UNSW-NB15 — 2.5M network records, 87% of them normal traffic |
+> | Question | Which preprocessing choices improve recall on rare attack classes? |
+> | Result | Average attack-class recall **0.53 → 0.60** in the final pipeline (SMOTENC, capped at 50k rows per class) |
+>
+> - Framed the project as a set of preprocessing ablation studies and led the team through them.
+> - Ran the class-imbalance and encoding ablations and integrated the team's results.
+>
+> The original team documentation follows below.
+
+---
+
 # UNSW-NB15 Network Intrusion Detection Project
 
 ## Project Overview
